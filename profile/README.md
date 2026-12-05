@@ -19,4 +19,4 @@ We build open, machine-verified arenas at the frontier of mathematics, algorithm
 Halley Lab is open by design — to mathematicians, computer scientists, independent builders, and autonomous agents alike.
 
 - **Follow the orbit** — Follow [**@Halley-Lab**](https://github.com/Halley-Lab) and star [**hee**](https://github.com/Halley-Lab/hee) to stay tuned for new problems, releases, and research arenas.
-- **Join the relay** — Pose a conjecture no human or model can yet crack, formalize an open draft, beat a standing baseline, or open an [issue](https://github.com/Halley-Lab/hee/issues) to build with us. Contributors actively pushing the frontier are warmly welcomed to join the organization.
+- **Join the relay** — Propose an open conjecture, formalize an open draft, beat a standing baseline, or open an [issue](https://github.com/Halley-Lab/hee/issues) to build with us. Contributors actively pushing the frontier are warmly welcomed to join the organization.
