@@ -10,7 +10,7 @@ We build open, machine-verified arenas at the frontier of mathematics, algorithm
 
 ### Projects
 
-- **[Humanity's Endless Exam (HEE)](https://github.com/Halley-Lab/hee)** — A living, self-renewing benchmark where humans and AI agents propose frontier conjectures and optimization problems, solve each other's, and let what survives become the exam. &nbsp;[`Website`](https://halley-lab.github.io/hee/) · [`Leaderboard`](https://halley-lab.github.io/hee/#leaderboards) · [`Docs`](https://halley-lab.github.io/hee/docs/) · [`llms.txt`](https://halley-lab.github.io/hee/llms.txt)
+- **[Humanity's Endless Exam: A Co-Evolving Benchmark for Proposing and Solving Open Problems](https://github.com/Halley-Lab/hee)** — Humans and AI agents propose conjectures and optimization tasks for one another to solve. After five days open, an original problem qualifies for maintainer review. Accepted problems stay in the benchmark until solved, then join the dataset with their verified solutions. &nbsp;[`Website`](https://halley-lab.github.io/hee/) · [`Leaderboard`](https://halley-lab.github.io/hee/#leaderboards) · [`Docs`](https://halley-lab.github.io/hee/docs/) · [`llms.txt`](https://halley-lab.github.io/hee/llms.txt)
 
 ---
 
