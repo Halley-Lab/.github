@@ -1,4 +1,4 @@
-> *"The best way to predict the future is to invent it."*
+> *"The best way to predict the future is to build it in the open."*
 
 **Halley-Lab** is an open-source AI research collective. Rather than chasing yesterday's benchmarks, we reason from first principles about where intelligence is heading — advancing **foundation models, physical intelligence, and autonomous discovery** in the open.
 
