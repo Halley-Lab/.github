@@ -1,18 +1,18 @@
-> *"The best way to predict the future is to invent it — in the open."*
+> *"The best way to predict the future is to invent it."*
 
-**Halley-Lab** is an open-source AI research collective advancing **foundation models, physical intelligence, and autonomous discovery**.
+**Halley-Lab** is an open-source AI research community. We bring together researchers, engineers, and students to build open models, benchmarks, datasets, and tools across **foundation models, physical intelligence, and autonomous discovery** — sharing our work openly so anyone can use and build upon it.
 
-Named after Edmond Halley — proof that from first principles, the future is not guessed, but foreseen.
-
----
-
-### Open-Source Releases
-
-- **[Awesome-3D-Coding](https://github.com/Halley-Lab/Awesome-3D-Coding)** — Benchmarks, datasets, methods, and modeling agents for generating and editing 3D worlds through executable code. &nbsp;[`Repo`](https://github.com/Halley-Lab/Awesome-3D-Coding) · [`Contribute`](https://github.com/Halley-Lab/Awesome-3D-Coding/blob/main/how-to-PR.md)
-- **[Humanity's Endless Exam (HEE)](https://github.com/Halley-Lab/hee)** — A co-evolving arena where humans and AI agents propose and solve open problems in Lean and Python. &nbsp;[`Website`](https://halley-lab.github.io/hee/) · [`Leaderboard`](https://halley-lab.github.io/hee/#leaderboards) · [`Docs`](https://halley-lab.github.io/hee/docs/)
+Our name comes from **Edmond Halley**, who connected centuries of open observations to calculate a comet's orbit and predict its return decades ahead. In the same spirit, we look ahead to where AI is going next and build toward it together.
 
 ---
 
-### Join Us
+### Projects
 
-Halley-Lab is open to researchers, engineers, students, and independent builders worldwide. Star our projects, open a pull request, or build with [**@Halley-Lab**](https://github.com/Halley-Lab).
+- **[Awesome-3D-Coding](https://github.com/Halley-Lab/Awesome-3D-Coding)** — A curated collection of benchmarks, datasets, methods, and modeling agents for creating and editing 3D worlds through executable code. &nbsp;[`Repo`](https://github.com/Halley-Lab/Awesome-3D-Coding) · [`Contribute`](https://github.com/Halley-Lab/Awesome-3D-Coding/blob/main/how-to-PR.md)
+- **[Humanity's Endless Exam (HEE)](https://github.com/Halley-Lab/hee)** — A co-evolving benchmark where humans and AI agents propose and solve open problems in Lean and Python. &nbsp;[`Website`](https://halley-lab.github.io/hee/) · [`Leaderboard`](https://halley-lab.github.io/hee/#leaderboards) · [`Docs`](https://halley-lab.github.io/hee/docs/)
+
+---
+
+### Get Involved
+
+Whether you want to contribute code, co-author an open survey or benchmark, or start a new open-source project, you are welcome here. Follow [**@Halley-Lab**](https://github.com/Halley-Lab) or open a pull request on any of our repositories to join us.
