@@ -15,4 +15,4 @@ Our name comes from [**Edmond Halley**](https://www.google.com/search?q=Edmond+H
 
 ### Get Involved
 
-Whether you want to contribute code, co-author an open survey or benchmark, or start a new open-source project, you are welcome here. Follow [**@Halley-Lab**](https://github.com/Halley-Lab) or open a pull request on any of our repositories to join us.
+Whether you want to contribute code, co-author an open survey or benchmark, or start a new open-source project, you are welcome here. Follow [**@Halley-Lab**](https://github.com/Halley-Lab), open a pull request on any of our repositories, or reach us at [**halleylab.ai@gmail.com**](mailto:halleylab.ai@gmail.com).
