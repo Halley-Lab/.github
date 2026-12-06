@@ -1,8 +1,8 @@
-> *"The best way to predict the future is to compute its trajectory — and build it."*
+> *"The best way to predict the future is to invent it."*
 
 **Halley-Lab** is an open-source AI research collective. Rather than chasing yesterday's benchmarks, we reason from first principles about where intelligence is heading — advancing **foundation models, physical intelligence, and autonomous discovery** in the open.
 
-We take our name from Edmond Halley, who did not guess the future, but calculated an unseen orbit from first principles and predicted its arrival decades ahead.
+We take our name from Edmond Halley, who looked at scattered observations across centuries and saw what would arrive decades ahead.
 
 ---
 
@@ -13,6 +13,6 @@ We take our name from Edmond Halley, who did not guess the future, but calculate
 
 ---
 
-### Build the Future With Us
+### Join Us
 
 Halley-Lab is open to researchers, engineers, students, and independent builders worldwide. Star our projects, open a pull request, or launch new open-source initiatives with [**@Halley-Lab**](https://github.com/Halley-Lab).
