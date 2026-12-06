@@ -1,8 +1,8 @@
-> *"The best way to predict the future is to build it in the open."*
+> *"The best way to predict the future is to invent it — in the open."*
 
-**Halley-Lab** is an open-source AI research collective. Rather than chasing yesterday's benchmarks, we reason from first principles about where intelligence is heading — advancing **foundation models, physical intelligence, and autonomous discovery** in the open.
+**Halley-Lab** is an open-source AI research collective advancing **foundation models, physical intelligence, and autonomous discovery**.
 
-We take our name from Edmond Halley, who looked at scattered observations across centuries and saw what would arrive decades ahead.
+Named after Edmond Halley — proof that from first principles, the future is not guessed, but foreseen.
 
 ---
 
@@ -15,4 +15,4 @@ We take our name from Edmond Halley, who looked at scattered observations across
 
 ### Join Us
 
-Halley-Lab is open to researchers, engineers, students, and independent builders worldwide. Star our projects, open a pull request, or launch new open-source initiatives with [**@Halley-Lab**](https://github.com/Halley-Lab).
+Halley-Lab is open to researchers, engineers, students, and independent builders worldwide. Star our projects, open a pull request, or build with [**@Halley-Lab**](https://github.com/Halley-Lab).
