@@ -1,18 +1,18 @@
-### Charting the Open Frontier of Intelligence
+> *"The best way to predict the future is to compute its trajectory — and build it."*
 
-**Halley-Lab** is an open-source AI research collective building foundational benchmarks, agentic systems, world models, and open infrastructure at the frontier of artificial intelligence.
+Edmond Halley did not guess the future; from first principles, he calculated an unseen orbit and predicted the future decades before it arrived.
 
-Named after Edmond Halley — who charted unseen orbits from open records shared across generations — we believe transformative intelligence should be researched, verified, and built in the open.
+**Halley-Lab** brings that spirit to open-source AI. Rather than chasing yesterday's benchmarks, we reason from first principles about where intelligence is heading — and build the **open models, agentic systems, executable 3D & physical worlds, and evaluation infrastructure** that make that future real.
 
 ---
 
-### Featured Open-Source Projects
+### Open-Source Releases
 
-- **[Awesome-3D-Coding](https://github.com/Halley-Lab/Awesome-3D-Coding)** — Benchmarks, datasets, methods, and agents for generating and editing 3D worlds through executable code. &nbsp;[`Repo`](https://github.com/Halley-Lab/Awesome-3D-Coding) · [`Contribute`](https://github.com/Halley-Lab/Awesome-3D-Coding/blob/main/how-to-PR.md)
+- **[Awesome-3D-Coding](https://github.com/Halley-Lab/Awesome-3D-Coding)** — Benchmarks, datasets, methods, and modeling agents for generating and editing 3D worlds through executable code. &nbsp;[`Repo`](https://github.com/Halley-Lab/Awesome-3D-Coding) · [`Contribute`](https://github.com/Halley-Lab/Awesome-3D-Coding/blob/main/how-to-PR.md)
 - **[Humanity's Endless Exam (HEE)](https://github.com/Halley-Lab/hee)** — A co-evolving arena where humans and AI agents propose and solve open problems in Lean and Python. &nbsp;[`Website`](https://halley-lab.github.io/hee/) · [`Leaderboard`](https://halley-lab.github.io/hee/#leaderboards) · [`Docs`](https://halley-lab.github.io/hee/docs/)
 
 ---
 
-### Join Us
+### Build the Future With Us
 
-We welcome researchers, engineers, students, and independent builders worldwide. Star a repo, open a pull request, or launch new open-source research with [**@Halley-Lab**](https://github.com/Halley-Lab).
+Halley-Lab is open to researchers, engineers, students, and independent builders worldwide. Star our projects, open a pull request, or launch new open-source initiatives with [**@Halley-Lab**](https://github.com/Halley-Lab).
