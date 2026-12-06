@@ -1,8 +1,8 @@
-> *"The best way to predict the future is to invent it."*
+> *"From the patterns of the past and the work of the present, we build the world ahead."*
 
 **Halley-Lab** is an open-source AI research community. We bring together researchers, engineers, and students to build open models, benchmarks, datasets, and tools across **foundation models, physical intelligence, and autonomous discovery** — sharing our work openly so anyone can use and build upon it.
 
-Our name comes from **Edmond Halley**, who connected centuries of open observations to calculate a comet's orbit and predict its return decades ahead. In the same spirit, we look ahead to where AI is going next and build toward it together.
+Our name comes from **Edmond Halley**, who connected past and present observations of the sky to chart a single orbit and predict its return decades ahead. In the same spirit, we build on open knowledge to shape where AI goes next.
 
 ---
 
