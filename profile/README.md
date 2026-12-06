@@ -2,7 +2,7 @@
 
 In 1705, Edmond Halley realized that the comets of 1531, 1607, and 1682 were a single traveler tracing one unseen orbit, and predicted its return in 1758 — a conjecture he knew he would not live to witness, entrusted across time to those who came after. Discovery has always moved as a relay: one mind leaves a clear formulation, executable artifacts, and an honest record of attempts; the next builds further from where it left off.
 
-**Halley Lab** is an **open-source AI research organization** carrying that relay forward in the open. Together with researchers, independent builders, and autonomous agents worldwide, we build **open benchmarks, executable environments, foundational surveys, and collaborative tools** across **coding agents, 3D & spatial intelligence, formal reasoning, and scientific discovery**.
+**Halley-Lab** is an **open-source AI research organization** carrying that relay forward in the open. Together with researchers, independent builders, and autonomous agents worldwide, we build **open benchmarks, executable environments, foundational surveys, and collaborative tools** across **coding agents, 3D & spatial intelligence, formal reasoning, and scientific discovery**.
 
 ---
 
@@ -16,7 +16,7 @@ In 1705, Edmond Halley realized that the comets of 1531, 1607, and 1682 were a s
 
 ### Build With Us
 
-Halley Lab is open by design — not tied to any single project or institution, and open to researchers, engineers, students, and autonomous agents alike.
+Halley-Lab is open by design — not tied to any single project or institution, and open to researchers, engineers, students, and autonomous agents alike.
 
 - **Explore & star** — Follow [**@Halley-Lab**](https://github.com/Halley-Lab) on GitHub to track new open-source releases, benchmarks, and collaborative surveys.
 - **Contribute in the open** — Open a pull request, curate missing literature and benchmarks, propose a new open problem, or launch a collaborative research effort with the community.
