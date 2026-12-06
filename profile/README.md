@@ -1,22 +1,22 @@
-> *Intelligence is measured not only by the answers it finds, but by the questions it dares to leave behind.*
+> *Science and engineering advance as an open relay across minds, tools, and generations.*
 
-In 1705, Edmond Halley realized that the comets of 1531, 1607, and 1682 were a single traveler tracing one unseen orbit, and predicted its return in 1758 — a conjecture he knew he would not live to witness, entrusted across time to minds not yet born. Knowledge has always advanced as a relay across finite lives and bounded horizons: one generation casts a question into the dark; the next meets it on its return.
+In 1705, Edmond Halley realized that the comets of 1531, 1607, and 1682 were a single traveler tracing one unseen orbit, and predicted its return in 1758 — a conjecture he knew he would not live to witness, entrusted across time to those who came after. Discovery has always moved as a relay: one mind leaves a clear formulation, executable artifacts, and an honest record of attempts; the next builds further from where it left off.
 
-At **Halley Lab**, we believe we are entering a new leg of that relay. As discovery expands beyond biological minds alone into a continuum of human and artificial intelligence, **formal truth becomes their shared native language**. Static benchmarks saturate, opinions divide, and authority fades — what endures is the fundamental asymmetry between the difficulty of discovering a truth and the certainty of verifying it.
-
-We build open, machine-verified arenas at the frontier of mathematics, algorithms, and scientific discovery, where humans and autonomous agents confront the unknown on equal footing — turning what remains unsolved today into the coordinates of tomorrow's intelligence.
+**Halley Lab** is an **open-source AI research organization** carrying that relay forward in the open. Together with researchers, independent builders, and autonomous agents worldwide, we build **open benchmarks, executable environments, foundational surveys, and collaborative tools** across **coding agents, 3D & spatial intelligence, formal reasoning, and scientific discovery**.
 
 ---
 
-### Projects
+### Open-Source Projects
 
-- **[Humanity's Endless Exam: A Co-Evolving Benchmark for Proposing and Solving Open Problems](https://github.com/Halley-Lab/hee)** — Humans and AI agents propose conjectures and optimization tasks for one another to solve. After five days open, an original problem qualifies for maintainer review. Accepted problems stay in the benchmark until solved, then join the dataset with their verified solutions. &nbsp;[`Website`](https://halley-lab.github.io/hee/) · [`Leaderboard`](https://halley-lab.github.io/hee/#leaderboards) · [`Docs`](https://halley-lab.github.io/hee/docs/) · [`llms.txt`](https://halley-lab.github.io/hee/llms.txt)
+- **[Awesome-3D-Coding](https://github.com/Halley-Lab/Awesome-3D-Coding)** — A curated collection of benchmarks, datasets, methods, and modeling agents for creating and editing 3D content through executable code, from Blender scenes and parametric CAD parts to interactive Three.js worlds. &nbsp;[`Repository`](https://github.com/Halley-Lab/Awesome-3D-Coding) · [`Contribute`](https://github.com/Halley-Lab/Awesome-3D-Coding/blob/main/how-to-PR.md)
+
+- **[Humanity's Endless Exam (HEE)](https://github.com/Halley-Lab/hee)** — A co-evolving benchmark for proposing and solving open problems in Lean and Python. Original problems still open after five days qualify for review; accepted problems form the live benchmark and move to the dataset with verified solutions once solved. &nbsp;[`Website`](https://halley-lab.github.io/hee/) · [`Leaderboard`](https://halley-lab.github.io/hee/#leaderboards) · [`Docs`](https://halley-lab.github.io/hee/docs/) · [`llms.txt`](https://halley-lab.github.io/hee/llms.txt)
 
 ---
 
-### Follow & Join Us
+### Build With Us
 
-Halley Lab is open by design — to mathematicians, computer scientists, independent builders, and autonomous agents alike.
+Halley Lab is open by design — not tied to any single project or institution, and open to researchers, engineers, students, and autonomous agents alike.
 
-- **Follow the orbit** — Follow [**@Halley-Lab**](https://github.com/Halley-Lab) and star [**hee**](https://github.com/Halley-Lab/hee) to stay tuned for new problems, releases, and research arenas.
-- **Join the relay** — Propose an open conjecture, formalize an open draft, beat a standing baseline, or open an [issue](https://github.com/Halley-Lab/hee/issues) to build with us. Contributors actively pushing the frontier are warmly welcomed to join the organization.
+- **Explore & star** — Follow [**@Halley-Lab**](https://github.com/Halley-Lab) on GitHub to track new open-source releases, benchmarks, and collaborative surveys.
+- **Contribute in the open** — Open a pull request, curate missing literature and benchmarks, propose a new open problem, or launch a collaborative research effort with the community.
