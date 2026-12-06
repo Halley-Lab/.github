@@ -1,8 +1,8 @@
 > *"The best way to predict the future is to compute its trajectory — and build it."*
 
-Edmond Halley did not guess the future; from first principles, he calculated an unseen orbit and predicted the future decades before it arrived.
+**Halley-Lab** is an open-source AI research collective. Rather than chasing yesterday's benchmarks, we reason from first principles about where intelligence is heading — and build the **open models, agentic systems, executable 3D & physical worlds, and evaluation infrastructure** that make that future real.
 
-**Halley-Lab** brings that spirit to open-source AI. Rather than chasing yesterday's benchmarks, we reason from first principles about where intelligence is heading — and build the **open models, agentic systems, executable 3D & physical worlds, and evaluation infrastructure** that make that future real.
+We take our name from Edmond Halley, who did not guess the future, but calculated an unseen orbit from first principles and predicted its arrival decades ahead.
 
 ---
 
